@@ -172,3 +172,5 @@ Contributors will be recognized in the README.md file. Thank you for helping the
 ---
 
 **Maintained by [Geseidl Consulting Group](https://geseidl.ro)**
+
+Follow [project governance](GOVERNANCE.md) when starting work, reviewing changes and handing over a release.
