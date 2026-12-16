@@ -1,6 +1,6 @@
 # Project governance
 
-Edition 3 · applies to this repository. Keep stricter contribution and release requirements in force.
+Edition 4 · applies to this repository. Keep stricter contribution and release requirements in force.
 
 ## Before changing the project
 
@@ -19,3 +19,14 @@ For a failed check, record the cause, corrective change and outcome on another c
 For a proposed improvement, give the maintainer a reproducible example, impact and limits.
 Document any exception with its owner, justification, compensating check and review date.
 Revisit the decision when the source or release changes. Keep previous decisions traceable.
+
+## First debugging session
+
+Every application, service, integration and tool must support verbose logging by component, operation or job.
+Before the first attempt to reproduce an error, enable verbose logging for the affected area only.
+If missing, implement and test it there immediately. Trace each step, branch, dependency call and retry
+with a timestamp, correlation ID, elapsed time, outcome and safe error class. Check the external result
+before retrying a write. Never record secrets, personal data or raw payloads.
+Bound duration, volume, access and retention. Restore normal logging automatically, including on failure.
+Test a synthetic failure, isolation from other operations, redaction and return to normal. Record the
+activation command, output location, scope and proof with the change.
